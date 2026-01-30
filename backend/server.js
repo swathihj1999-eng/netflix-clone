@@ -5,7 +5,7 @@ const app = express();
 app.use(cors()); // This tells the browser to allow port 5175 to talk to 5000
 app.use(express.json());
 
-const MOCK_USER = { email: "user@netflix.com", password: "password123" };
+const MOCK_USER = { email: "swathi@netflix.com", password: "123" };
 
 // Make sure the path matches your Axios call: '/api/login'
 app.post('/api/login', (req, res) => {
